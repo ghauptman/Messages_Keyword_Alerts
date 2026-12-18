@@ -1,4 +1,4 @@
-# Messages Keyword Alerts
+# Google Messages Keyword Alerts
 
 Messages Keyword Alerts is an Android app that watches incoming Google Messages texts and sends a phone notification when a new message contains a keyword or phrase. It is the text-message companion to Gmail Keyword Alerts.
 
